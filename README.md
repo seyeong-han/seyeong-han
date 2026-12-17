@@ -8,10 +8,8 @@ Partner Engineer, Generative AI at **Meta**. I help developers build with Meta's
 
 ## Recent work
 
-**Meta Model API cookbook** ([meta-models/meta-model-cookbook](https://github.com/meta-models/meta-model-cookbook))
-- [Muse Image 2 + Muse Video 2 recipes](https://github.com/meta-models/meta-model-cookbook/tree/main/09_muse_image_video): five launch recipes covering a multi-shot story with consistent characters, a stage-by-stage explainer, a product ad, multi-turn image editing, and the image and video tools in Muse Code.
-- [Muse Ember recipes](https://github.com/meta-models/meta-model-cookbook/tree/main/08_muse_ember): porting Python to Rust, organizing a photo library with subagents, and finding one photo in thousands.
-- [Voice Chess](https://github.com/meta-models/meta-model-cookbook/tree/main/06_muse_voice/02_voice_chess_cua): a voice-controlled computer-use recipe.
+**Meta Model API** ([meta-models/meta-model-cookbook](https://github.com/meta-models/meta-model-cookbook))
+- Muse Image 2 + Video 2 and Muse Ember in the Meta Model API.
 
 **Muse Voice in the ecosystem**
 - Streaming speech-to-text plugin for Muse Voice in [LiveKit Agents](https://github.com/livekit/agents/pull/7097).
