@@ -35,7 +35,7 @@ Partner Engineer, Generative AI at **Meta**. I help developers and partners buil
 ## Background
 
 - Technical lead of [memary](https://github.com/kingjulio8238/Memary), an open-source memory layer for autonomous agents.
-- Co-founder and CTO of Resia.
+- Full-stack ML Engineer of Resia.
 - MLOps and edge ML at Nearthlab; model serving at SNUAILAB.
 - Master's in Engineering Management, The University of Texas at Austin.
 
