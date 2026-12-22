@@ -21,7 +21,7 @@ Partner Engineer, Generative AI at **Meta**. I help developers and partners buil
     <td width="33%" align="center" valign="top">
       <a href="https://www.youtube.com/@Resia.design"><img src="https://github.com/user-attachments/assets/8520fcb1-4764-4cd0-b4c0-750cf51d0692" alt="Resia website" /></a>
       <br /><b><a href="https://www.youtube.com/@Resia.design">Resia</a></b>
-      <br /><sub>A generative-AI home remodeling platform I co-founded as CTO.</sub>
+      <br /><sub>A generative-AI home remodeling platform.</sub>
     </td>
   </tr>
 </table>
